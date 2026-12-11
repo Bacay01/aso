@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* screens wider than they are tall (laptops, landscape tablets and phones) */
+@custom-variant wide (@media (min-aspect-ratio: 5/4));
+/* very short screens, e.g. a phone turned sideways */
+@custom-variant short (@media (max-height: 500px));
+
+@theme {
+  /* navy and white */
+  --color-ink: #0b1d3f; /* navy */
+  --color-navy-2: #14306a; /* lighter navy for glows */
+  --color-sky: #c9d7f2; /* pale blue on navy */
+  --color-paper: #ffffff;
+  --color-mist: #f1f4f9;
+  --color-line: #e0e6f0;
+  --color-muted: #66708a;
+  --color-sale: #2f5be7; /* royal blue for tags and sale */
+  --font-sans: var(--font-geist);
+  --font-serif: var(--font-instrument);
+  --font-display: var(--font-anton); /* the giant condensed headline */
+  --font-wide: var(--font-archivo); /* extra-wide heavy caps */
+
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  --animate-kenburns: kenburns 18s ease-out both;
+  @keyframes kenburns {
+    from { transform: scale(1.12); }
+    to { transform: scale(1); }
+  }
+}
+
+html,
+body {
+  height: 100%;
+  background: #0b1d3f;
+  color: var(--color-ink);
+}
+
+/* extra-wide black caps, like "STYLE IN MOTION" */
+@utility font-wide {
+  font-family: var(--font-wide);
+  font-variation-settings: "wdth" 125;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+/* outlined navy letters */
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-ink);
+}
+
+/* Fit Room sliders: thin white track, round thumb */
+.fit-range {
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.2);
+  outline: none;
+}
+.fit-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.35);
+  cursor: grab;
+}
+.fit-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  cursor: grab;
+}
+.fit-range:focus-visible {
+  box-shadow: 0 0 0 3px rgb(201 215 242 / 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
