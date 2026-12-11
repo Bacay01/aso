@@ -154,9 +154,9 @@ export default function Home() {
           <div className="pointer-events-none absolute -right-10 -top-24 font-display text-[16rem] leading-none text-white/[0.04] md:text-[22rem]" aria-hidden>
             FIT
           </div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-sky">New · 3D</p>
+          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-sky">New · Try-on</p>
           <p className="mt-4 max-w-xl font-wide text-3xl leading-[0.95] md:text-5xl">The Fit Room</p>
-          <p className="mt-4 max-w-md text-[15px] text-white/65">Pick a body, skin tone and age, then try on any top, trousers, shoes, watch or cap from the store before you buy.</p>
+          <p className="mt-4 max-w-md text-[15px] text-white/65">Put a whole outfit together on our model: any top, jacket, trousers, shoes, watch and cap. See the colours side by side before you buy.</p>
           <Link href="/fit-room" className="group mt-7 inline-flex h-12 items-center gap-2 rounded-full bg-white pl-6 pr-5 text-sm font-semibold uppercase tracking-wide text-ink transition hover:bg-sky">
             Try it on <ArrowRight size={17} className="transition group-hover:translate-x-1" />
           </Link>

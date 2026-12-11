@@ -9,7 +9,7 @@ const archivo = Archivo({ subsets: ["latin", "latin-ext", "vietnamese"], axes: [
 
 export const metadata = {
   title: "ÀṢỌ — Everything you wear",
-  description: "A full-wear store concept: clothes, shoes, watches and caps, with a 3D fit room.",
+  description: "A full-wear store concept: clothes, shoes, watches and caps, with a fit room to build whole outfits.",
 };
 
 export const viewport = { themeColor: "#0b1d3f" };

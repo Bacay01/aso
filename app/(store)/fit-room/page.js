@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import FitRoom from "./FitRoom";
 
-export const metadata = { title: "Fit Room — ÀṢỌ", description: "Dress a 3D avatar in anything from the store before you buy." };
+export const metadata = { title: "Fit Room — ÀṢỌ", description: "Build a whole outfit on our model from anything in the store before you buy." };
 
 export default function Page() {
   return (

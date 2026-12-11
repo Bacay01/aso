@@ -23,11 +23,8 @@ export default function Credits() {
         ))}
       </ul>
       <p className="mt-8 text-sm text-muted">
-        The Fit Room’s 3D body and its shape controls come from{" "}
-        <a href="https://github.com/makehumancommunity/makehuman" target="_blank" rel="noreferrer" className="text-ink underline underline-offset-4">
-          MakeHuman
-        </a>{" "}
-        (CC0). The hero models were cut out of the photos above with ordinary image processing.
+        The Fit Room’s model and studio are AI-generated images made with Google Gemini from the product photos above. The hero
+        models were cut out of the photos above with ordinary image processing.
       </p>
       </div>
     </main>
